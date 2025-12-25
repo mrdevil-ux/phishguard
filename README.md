@@ -1,16 +1,16 @@
 # PhishGuard 🔐
 
-PhishGuard is a phishing website detection tool that analyzes URL patterns
-to identify potentially malicious websites.
+A phishing website detection project built for hackathons.
 
 ## Features
 - Detects suspicious URLs
-- Explains why a site is risky
-- Lightweight & beginner friendly
+- Explains why a site is phishing
+- Simple & beginner friendly
 
 ## Tech Stack
 - Python
-- Rule-based detection
+- HTML, CSS, JavaScript
 
-## Use Case
-Helps users avoid phishing attacks and fake websites.
+## Status
+Frontend demo live on GitHub Pages  
+Backend logic included in repository
